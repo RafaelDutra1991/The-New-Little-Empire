@@ -36,7 +36,10 @@ Found a bug or have feedback to share?
 ---
 
 ### Keywords & Tags
-Little Empire, New Little Empire, The New Little Empire, strategy game, city building, alliance wars, sea war, battlefield, heroes, equipment, adventures, remake, test build, Little empire server, Little empire private, 
+---
+
+### Keywords & Tags
+**The New Little Empire** (*New Little Empire*) is a strategy game inspired by *Little Empire*, featuring city building, heroes, equipment, adventures, battlefield, alliance wars, and sea war during its active test build.
 
 ---
 © 2026 **The New Little Empire**. 
