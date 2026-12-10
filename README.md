@@ -33,6 +33,8 @@ Found a bug or have feedback to share?
 * Open an **[Issue on GitHub](https://github.com/rafaeldevcode/new-little-empire/issues)** with details.
 * Join our community and stay updated: **[Website, Reddit, or Discord link]**
 
+---
+
 ### Keywords & Tags
 Little Empire, New Little Empire, The New Little Empire, strategy game, city building, alliance wars, sea war, battlefield, heroes, equipment, adventures, remake, test build, Little empire server, Little empire private, 
 
