@@ -8,7 +8,7 @@ Welcome to **The New Little Empire**, a game inspired by *Little Empire*, which 
 
 Click the link below to download the latest build directly from the Releases section:
 
-👉 **[DOWNLOAD NEW LITTLE EMPIRE (Latest Release)]([https://itch.io/profile/thenewlittleempire])**
+👉 **[DOWNLOAD NEW LITTLE EMPIRE (Latest Release)](https://itch.io/profile/thenewlittleempire)**
 
 > **Current Status:** 🔄 Alpha / Open Testing *(update as needed)*
 
@@ -26,19 +26,6 @@ In **New Little Empire**, you start with a small settlement and expand it into a
 
 ---
 
-## 💻 How to Install
-
-1. Go to the **[Releases](https://github.com/rafaeldevcode/new-little-empire/releases)** tab on this repository.
-2. Download the package for your platform (`.exe`, `.zip`, or `.apk`).
-3. Extract the files (if zipped) and launch the game.
-
-### 📋 System Requirements
-* **OS:** [e.g., Windows 10/11 or Android 8.0+]
-* **Memory:** [e.g., 4 GB RAM]
-* **Storage:** [e.g., 500 MB available space]
-* **Network:** Active internet connection
-
----
 
 ## 🐛 Bug Reports & Community
 
