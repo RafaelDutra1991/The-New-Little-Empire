@@ -1,4 +1,4 @@
-# 🏰 The New Little Empire
+# 🏰 # The New Little Empire — Strategy Game Inspired by Little Empire
 
 Welcome to **The New Little Empire**, a game inspired by *Little Empire*, which was a big part of many people's lives and left a lasting mark on everyone who loved *Little Empire*.
 
